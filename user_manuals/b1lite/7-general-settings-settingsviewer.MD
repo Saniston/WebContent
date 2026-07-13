@@ -1,3 +1,9 @@
+---
+Title: Definições SAP Business One
+Tags: configuracao, sap, ajuda
+Category: General
+---
+
 ## Visualização das configurações -> Parceiro de negócio
 Na sessão visualização das configurações é possível ver definições gerais que afetam os processos de aprovação de documentos no SAP Business One. Trata-se de uma tela para leitura das definições que devem ser feitas dentro do SAP Business One.
 

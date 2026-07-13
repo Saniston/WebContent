@@ -1,3 +1,9 @@
+---
+Title: Configurações de Logo
+Tags: configuracao, logo, ajuda
+Category: General
+---
+
 ## Parâmetros gerais -> Logotipo
 O B1Lite na sessão logotipo de parâmetros gerais permite ao usuário customizar o logo, plano de fundo, posição da imagem padrão para exibição se sua própria marca.
 

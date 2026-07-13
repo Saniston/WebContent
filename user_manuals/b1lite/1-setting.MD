@@ -1,3 +1,9 @@
+---
+Title: Configuração Inicial
+Tags: configuracao, sap, conexao, ajuda
+Category: General
+---
+
 ## Configuração inicial
 As configurações de inicialização permitem ao usuário definir a conexão com o SAP Business One. Permitem ainda extender funcionalidades da aplicação e atribuir acessos de bases de dados a usuários específicos do SAP Business One.
 

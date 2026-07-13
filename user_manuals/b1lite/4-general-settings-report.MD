@@ -1,3 +1,9 @@
+---
+Title: Configurações de Relatório
+Tags: configuracao, relatorio, ajuda
+Category: General
+---
+
 ## Parâmetros gerais -> Relatório de Documento
 Para definir parâmetros de relatórios com comentários adicionais ou ocultar informações acesse: Menu -> Configurações -> Configurações -> Parâmetros gerais -> Aba Relatóori de documento
 

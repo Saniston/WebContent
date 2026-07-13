@@ -1,3 +1,9 @@
+---
+Title: Configurações de Integração
+Tags: configuracao, integracao, ajuda
+Category: General
+---
+
 ## Parâmetros gerais -> Integração
 O B1Lite permite integração com as soluções Bank Plus (Emissão de boletos) e Invoice One (Emissão de nota fiscal). 
 

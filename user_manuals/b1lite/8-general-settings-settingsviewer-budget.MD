@@ -1,3 +1,9 @@
+---
+Title: Definições de Orçamento
+Tags: configuracao, orcamento, sap, ajuda
+Category: General
+---
+
 ## Visualização das configurações -> Orçamento
 Na sessão visualização das configurações é possível ver definições gerais que afetam os processos que envolva orçamento.
 
@@ -10,3 +16,5 @@ Menu -> Configurações -> Configurações -> Visualização das configurações
 |Pedido de compra|Se habilitado indica que as ações impactam no pedido de compra|
 |Recebimento de mercadoria|Se habilitado indica que as ações impactam no recebimento de mercadoria|
 |Contabilidade|Se habilitado indica que as ações impactam no lançamento contábil|
+
+[Próximo -> Cadastro de parceiro de negócios](9-business-partner-registration.MD)

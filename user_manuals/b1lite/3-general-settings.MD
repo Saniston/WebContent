@@ -1,6 +1,13 @@
+---
+Title: Parâmetros Gerais
+Tags: configuracao, parametros, centro_custo, orcamento, ajuda
+Category: General
+---
+
 # Parâmetros gerais -> Geral
 Os parâmetros gerais do sistema permite fazer definições de regras gerais do sistema como obrigatoriedade de campos e habilitar novos campos em cadastros específicos.
 
+Acesso em parâmetros gerais
 Menu -> Configurações -> Configurações -> Parâmetros gerais
 
 |Campo|Descrição |
